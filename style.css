@@ -1,0 +1,100 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Navbar */
+#navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:transparent;
+    transition:all 0.4s ease;
+    z-index:1000;
+}
+
+/* Brand */
+.brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+/* Logo Image */
+.logo-img{
+    width:50px;
+    height:50px;
+    object-fit:cover;
+    border-radius:50%;
+    transition:0.5s;
+}
+
+.logo-img:hover{
+    transform:rotate(360deg) scale(1.1);
+}
+
+/* Logo Text */
+.logo-text{
+    font-size:28px;
+    font-weight:bold;
+    color:white;
+    letter-spacing:2px;
+}
+
+/* Navigation Links */
+.nav-links{
+    list-style:none;
+    display:flex;
+}
+
+.nav-links li{
+    margin-left:25px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    padding:8px 15px;
+    border-radius:5px;
+    transition:0.3s ease;
+}
+
+/* Hover Effect */
+.nav-links a:hover{
+    background:white;
+    color:#0077ff;
+    transform:translateY(-3px);
+}
+
+/* Scroll Effect */
+.scrolled{
+    background:#0f172a;
+    box-shadow:0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* Hero Section */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0077ff,#00c6ff);
+}
+
+.hero h1{
+    color:white;
+    font-size:50px;
+}
+
+/* Content */
+.content{
+    padding:100px 50px;
+    font-size:20px;
+}
